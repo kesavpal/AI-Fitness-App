@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap');
+@import "tailwindcss";
+
+/* Enables dark mode class support in Tailwind v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Global Font */
+*{
+  font-family: "Rethink Sans", sans-serif;
+}
+
+/* Base */
+html,
+body{
+  @apply min-h-screen bg-white text-black dark:bg-slate-950 dark:text-white transition-colors duration-200;
+}
+
+#root{
+  @apply min-h-screen;
+}
+
+/* Shared Page Styles */
+.page-container{
+  @apply min-h-screen bg-slate-50 dark:bg-slate-950 pb-24 transition-colors duration-200;
+}
+
+.page-header{
+  @apply bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 p-6 pt-12 transition-colors duration-200;
+}
+
+.layout-container{
+  @apply min-h-screen lg:flex bg-white dark:bg-slate-950 transition-colors duration-200;
+}
+
+.page-content-grid{
+  @apply p-4 lg:p-6 space-y-4 lg:grid lg:grid-cols-2 lg:gap-6;
+}
+
+/* Login */
+.login-page-container{
+  @apply flex items-center justify-center w-full h-screen px-4 bg-white dark:bg-slate-950;
+}
+
+.login-form{
+  @apply flex w-full flex-col max-w-80;
+}
+
+.login-input{
+  @apply pl-10 rounded-md ring ring-gray-200 dark:ring-slate-700 bg-white dark:bg-slate-900 text-gray-900 dark:text-white p-2.5 w-full outline-none focus:ring-2 focus:ring-green-600;
+}
+
+.login-button{
+  @apply mt-6 py-2.5 w-full rounded-md bg-green-600 text-white hover:bg-green-700 disabled:opacity-60 text-sm;
+}
+
+/* Dashboard */
+.dashboard-header{
+  @apply bg-gradient-to-br from-emerald-500 to-emerald-600 text-white p-6 pt-12 pb-20 rounded-b-3xl;
+}
+
+.dashboard-grid{
+  @apply px-4 -mt-10 space-y-4 lg:grid lg:grid-cols-2 lg:gap-4 lg:px-6 lg:max-w-4xl lg:mx-auto;
+}
+
+.dashboard-card-grid{
+  @apply grid grid-cols-2 gap-4 lg:col-span-2;
+}
+
+/* Profile */
+.profile-content{
+  @apply p-4 lg:p-6 space-y-4 lg:grid grid-cols-2 gap-6;
+}
+
+.profile-info-row{
+  @apply flex items-center gap-4 p-3 bg-slate-50 dark:bg-slate-800 rounded-lg;
+}
+
+/* Food */
+.food-entry-item{
+  @apply flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-xl;
+}
+
+/* Activity */
+.activity-entry-item{
+  @apply flex items-center justify-between p-4 bg-slate-50 dark:bg-slate-800 rounded-xl;
+}
+
+/* Onboarding */
+.onboarding-container{
+  @apply min-h-screen flex flex-col bg-gradient-to-b from-emerald-50 to-white dark:from-slate-900 dark:to-slate-950;
+}
+
+.onboarding-wrapper{
+  @apply w-full lg:max-w-5xl mx-auto;
+}
+
+.onboarding-option-btn{
+  @apply w-full p-3 pl-5 rounded-xl border text-left
+  border-slate-200 dark:border-slate-700
+  bg-slate-50 dark:bg-slate-800
+  hover:border-slate-300 dark:hover:border-slate-600
+  cursor-pointer transition-all duration-200;
+}
+
+/* Sidebar */
+.sidebar-link{
+  @apply flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200;
+}
+
+.sidebar-link-active{
+  @apply bg-emerald-50 dark:bg-emerald-900/10
+  text-emerald-600 dark:text-emerald-400 font-medium;
+}
+
+.sidebar-link-inactive{
+  @apply text-slate-500 dark:text-slate-400
+  hover:bg-slate-50 dark:hover:bg-slate-800
+  hover:text-slate-700 dark:hover:text-slate-200;
+}
+
+/* Cards */
+.card{
+  @apply bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 p-5;
+}
+
+/* Buttons */
+.primary-btn{
+  @apply bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-2 rounded-xl transition;
+}
+
+.secondary-btn{
+  @apply bg-slate-100 dark:bg-slate-800 px-4 py-2 rounded-xl transition;
+}
